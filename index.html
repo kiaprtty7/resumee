@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Resume</title>
+
+  <style>
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      background: #f4f4f4;
+      padding: 20px;
+    }
+
+    .resume {
+      max-width: 800px;
+      background: #fff;
+      padding: 30px;
+      margin: auto;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .header {
+      display: flex;
+      align-items: flex-start;
+      gap: 30px;
+      margin-bottom: 30px;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 20px;
+    }
+
+    .photo-frame {
+      width: 140px;
+      height: 140px;
+      border: 3px solid #333;
+      border-radius: 10px;
+      overflow: hidden;
+      flex-shrink: 0;
+      background: #eee;
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    h1 {
+      margin: 0 0 10px 0;
+      color: #333;
+    }
+
+    h2 {
+      color: #333;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 5px;
+      margin-top: 25px;
+    }
+
+    .section {
+      margin-bottom: 25px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 5px;
+    }
+
+    p {
+      margin: 8px 0;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="resume">
+  
+  <script>
+    
+    let name = "Kearah Marie C. Aguinaldo";
+    const title = "BS Information Technology Student";
+    var about = "A simple person with many dreams, passionate about technology and learning new skills.";
+    
+    let email = "kearahmarieaguinaldo@gmail.com";
+    const phone = "09480286805";
+    var address = "San Roque, Magalang, Pampanga";
+    
+    let skills = ["Basic Coding", "Designing", "Drawing", "Stitching", "Fashionist"];
+    const education = ["Pampanga State Agricultural University - BS Information Technology (2023-Present)", "Dolores National High School - GAS (2020-2023)"];
+    var hobbies = ["Reading Books", "Playing Mobile Legends", "Cooking"];
+    
+    console.log("=== RESUME DATA ===");
+    console.log("NAME:", name);
+    console.log("TITLE:", title);
+    console.log("ABOUT:", about);
+    console.log("EMAIL:", email);
+    console.log("PHONE:", phone);
+    console.log("ADDRESS:", address);
+    console.log("SKILLS:", skills);
+    console.log("EDUCATION:", education);
+    console.log("HOBBIES:", hobbies);
+    console.log("===================");
+    
+    const currentYear = 2024;
+    const startYear = 2021;
+    let experienceYears = currentYear - startYear;
+    console.log("EXPERIENCE: IT Student for " + experienceYears + " years");
+  
+    document.write('<div class="header">');
+    document.write('<div class="photo-frame">');
+    document.write('<img src="profile.jpg" alt="Profile">');
+    document.write('</div>');
+    document.write('<div>');
+    document.write('<h1><strong>' + name + '</strong></h1>');
+    document.write('<p><strong>' + title + '</strong></p>');
+    document.write('<p>' + about + '</p>');
+    
+    document.write('</div>');
+    document.write('</div>');
+    
+    document.write('<div class="section">');
+    document.write('<h2>Skills</h2>');
+    document.write('<ul>');
+    
+    for (let i = 0; i < skills.length; i++) {
+      document.write('<li>' + skills[i] + '</li>');
+    }
+    
+    document.write('</ul>');
+    document.write('</div>');
+    
+    document.write('<div class="section">');
+    document.write('<h2>Education</h2>');
+    document.write('<ul>');
+    
+    for (var j = 0; j < education.length; j++) {
+      document.write('<li>' + education[j] + '</li>');
+    }
+    
+    document.write('</ul>');
+    document.write('</div>');
+    
+    document.write('<div class="section">');
+    document.write('<h2>Hobbies & Interests</h2>');
+    document.write('<ul>');
+    
+    let k = 0;
+    while (k < hobbies.length) {
+      document.write('<li>' + hobbies[k] + '</li>');
+      k++;
+    }
+    
+    document.write('</ul>');
+    document.write('</div>');
+    
+    document.write('<div class="section">');
+    document.write('<h2>Contact Information</h2>');
+    document.write('<p><strong>Email:</strong> ' + email + '</p>');
+    document.write('<p><strong>Phone:</strong> ' + phone + '</p>');
+    document.write('<p><strong>Location:</strong> ' + address + '</p>');
+    document.write('</div>');
+    
+    console.log("Resume has been successfully written to the document!");
+    console.log("Total skills listed: " + skills.length);
+    console.log("Total education entries: " + education.length);
+    console.log("Total hobbies listed: " + hobbies.length);
+    
+  </script>
+  
+  </div> 
+
+</body>
+</html>
